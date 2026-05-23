@@ -1,0 +1,221 @@
+[2026-05-05 18:09:34.682] Initializing SecureBank Server...
+[2026-05-05 18:09:34.720] UDP Ticker Server started on port 8001.
+[2026-05-05 18:09:34.744] TCP Server started. Listening on port 8000...
+[2026-05-05 18:10:13.358] Received UDP GET_RATES from 127.0.0.1:56101
+[2026-05-05 18:10:13.358] Sent UDP exchange rates to 127.0.0.1:56101
+[2026-05-05 18:10:19.002] New TCP connection accepted.
+[2026-05-05 18:10:19.006] [TCP] Client connected: 127.0.0.1:62468
+[2026-05-05 18:10:52.501] [TCP] Received from 127.0.0.1:62468: Balance
+[2026-05-05 18:10:52.504] [TCP] Sent to 127.0.0.1:62468: Current Balance: $1000.00
+[2026-05-05 18:18:51.726] Initializing SecureBank Server...
+[2026-05-05 18:18:51.751] UDP Ticker Server started on port 8001.
+[2026-05-05 18:18:51.761] TCP Server started. Listening on port 8000...
+[2026-05-05 18:19:20.907] New TCP connection accepted.
+[2026-05-05 18:19:20.914] [TCP] Client connected: 127.0.0.1:63885
+[2026-05-05 18:19:22.606] [TCP] Error with client 127.0.0.1:63885: Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-05-05 18:19:22.606] [TCP] Client disconnected: 127.0.0.1:63885
+[2026-05-05 18:19:30.356] New TCP connection accepted.
+[2026-05-05 18:19:30.356] [TCP] Client connected: 127.0.0.1:63887
+[2026-05-05 18:19:34.752] Received UDP GET_RATES from 127.0.0.1:63025
+[2026-05-05 18:19:34.752] Sent UDP exchange rates to 127.0.0.1:63025
+[2026-05-05 18:19:46.295] [TCP] Received from 127.0.0.1:63887: hi
+[2026-05-05 18:19:46.296] [TCP] Sent to 127.0.0.1:63887: CHATBOT: I didn't quite understand that. Please ask about 'help', 'hours', or 'loan'.
+[2026-05-05 18:19:51.866] [TCP] Received from 127.0.0.1:63887: hours
+[2026-05-05 18:19:51.866] [TCP] Sent to 127.0.0.1:63887: CHATBOT: Our business hours are 9 AM to 5 PM, Monday through Friday.
+[2026-05-05 18:22:37.236] [TCP] Received from 127.0.0.1:63887: exit
+[2026-05-05 18:22:37.237] [TCP] Sent to 127.0.0.1:63887: CHATBOT: Goodbye!
+[2026-05-05 18:22:37.237] [TCP] Error with client 127.0.0.1:63887: Unable to read data from the transport connection: An established connection was aborted by the software in your host machine..
+[2026-05-05 18:22:37.238] [TCP] Client disconnected: 127.0.0.1:63887
+[2026-05-05 18:24:44.933] Initializing SecureBank Server...
+[2026-05-05 18:24:44.957] UDP Ticker Server started on port 8001.
+[2026-05-05 18:24:44.967] TCP Server started. Listening on port 8000...
+[2026-05-05 18:24:55.405] New TCP connection accepted.
+[2026-05-05 18:24:55.411] [TCP] Client connected: 127.0.0.1:51285
+[2026-05-05 18:25:06.195] [TCP] Received from 127.0.0.1:51285: help
+[2026-05-05 18:25:06.206] [TCP] Sent to 127.0.0.1:51285: CHATBOT: I can help you with banking transactions. Use DEPOSIT:amount or WITHDRAW:amount.
+[2026-05-05 18:25:10.664] [TCP] Received from 127.0.0.1:51285: hours
+[2026-05-05 18:25:10.665] [TCP] Sent to 127.0.0.1:51285: CHATBOT: Our business hours are 9 AM to 5 PM, Monday through Friday.
+[2026-05-05 18:25:13.320] [TCP] Received from 127.0.0.1:51285: loan
+[2026-05-05 18:25:13.320] [TCP] Sent to 127.0.0.1:51285: CHATBOT: We offer personal and business loans. Please visit our website to apply.
+[2026-05-05 18:25:17.416] Received UDP GET_RATES from 127.0.0.1:57399
+[2026-05-05 18:25:17.416] Sent UDP exchange rates to 127.0.0.1:57399
+[2026-05-05 18:25:23.788] [TCP] Received from 127.0.0.1:51285: BALANCE
+[2026-05-05 18:25:23.790] [TCP] Sent to 127.0.0.1:51285: Current Balance: $1000.00
+[2026-05-05 18:25:29.214] [TCP] Received from 127.0.0.1:51285: exit
+[2026-05-05 18:25:29.214] [TCP] Sent to 127.0.0.1:51285: CHATBOT: Goodbye!
+[2026-05-05 18:25:29.217] [TCP] Error with client 127.0.0.1:51285: Unable to read data from the transport connection: An established connection was aborted by the software in your host machine..
+[2026-05-05 18:25:29.217] [TCP] Client disconnected: 127.0.0.1:51285
+[2026-05-05 18:27:57.368] New TCP connection accepted.
+[2026-05-05 18:27:57.369] [TCP] Client connected: 127.0.0.1:63454
+[2026-05-05 18:28:02.414] Initializing SecureBank Server...
+[2026-05-05 18:28:02.439] UDP Ticker Server started on port 8001.
+[2026-05-05 18:28:02.449] [SERVER ERROR] Only one usage of each socket address (protocol/network address/port) is normally permitted.
+[2026-05-05 18:28:02.450] Server shut down.
+[2026-05-05 18:28:08.188] [TCP] Received from 127.0.0.1:63454: exit
+[2026-05-05 18:28:08.189] [TCP] Sent to 127.0.0.1:63454: CHATBOT: Goodbye!
+[2026-05-05 18:28:08.189] [TCP] Error with client 127.0.0.1:63454: Unable to read data from the transport connection: An established connection was aborted by the software in your host machine..
+[2026-05-05 18:28:08.189] [TCP] Client disconnected: 127.0.0.1:63454
+[2026-05-05 18:28:21.394] Initializing SecureBank Server...
+[2026-05-05 18:28:21.419] UDP Ticker Server started on port 8001.
+[2026-05-05 18:28:21.428] TCP Server started. Listening on port 8000...
+[2026-05-05 18:28:30.783] New TCP connection accepted.
+[2026-05-05 18:28:30.789] [TCP] Client connected: 127.0.0.1:50725
+[2026-05-05 18:28:52.797] [TCP] Received from 127.0.0.1:50725: WITHDRAW:30
+[2026-05-05 18:28:52.810] [TCP] Sent to 127.0.0.1:50725: SUCCESS: Withdrew $30. New Balance: $970.00
+[2026-05-05 18:29:20.561] [TCP] Received from 127.0.0.1:50725: help
+[2026-05-05 18:29:20.562] [TCP] Sent to 127.0.0.1:50725: CHATBOT: I can help you with banking transactions. Use DEPOSIT:amount or WITHDRAW:amount.
+[2026-05-05 18:29:30.540] [TCP] Received from 127.0.0.1:50725: time
+[2026-05-05 18:29:30.540] [TCP] Sent to 127.0.0.1:50725: CHATBOT: I didn't quite understand that. Please ask about 'help', 'hours', or 'loan'.
+[2026-05-05 18:29:35.125] [TCP] Received from 127.0.0.1:50725: hours
+[2026-05-05 18:29:35.125] [TCP] Sent to 127.0.0.1:50725: CHATBOT: Our business hours are 9 AM to 5 PM, Monday through Friday.
+[2026-05-05 18:29:36.728] [TCP] Received from 127.0.0.1:50725: loan
+[2026-05-05 18:29:36.728] [TCP] Sent to 127.0.0.1:50725: CHATBOT: We offer personal and business loans. Please visit our website to apply.
+[2026-05-05 19:05:28.014] Initializing SecureBank Server...
+[2026-05-05 19:05:28.041] UDP Ticker Server started on port 8001.
+[2026-05-05 19:05:28.051] TCP Server started. Listening on port 8000...
+[2026-05-05 19:05:42.836] New TCP connection accepted.
+[2026-05-05 19:05:42.846] [TCP] Client connected: 127.0.0.1:58887
+[2026-05-05 19:05:47.696] Received UDP GET_RATES from 127.0.0.1:60557
+[2026-05-05 19:05:47.697] Sent UDP exchange rates to 127.0.0.1:60557
+[2026-05-05 19:06:05.879] New TCP connection accepted.
+[2026-05-05 19:06:05.881] [TCP] Client connected: 127.0.0.1:58894
+[2026-05-05 19:06:24.911] [TCP] Received from 127.0.0.1:58887: WITHDRAW:50
+[2026-05-05 19:06:24.913] [TCP] Sent to 127.0.0.1:58887: SUCCESS: Withdrew $50. New Balance: $920.00
+[2026-05-05 19:06:28.940] [TCP] Received from 127.0.0.1:58894: WITHDRAW:50
+[2026-05-05 19:06:28.941] [TCP] Sent to 127.0.0.1:58894: SUCCESS: Withdrew $50. New Balance: $870.00
+[2026-05-05 19:06:56.014] [TCP] Error with client 127.0.0.1:58887: Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[2026-05-05 19:06:56.016] [TCP] Client disconnected: 127.0.0.1:58887
+[2026-05-05 19:59:18.244] Initializing SecureBank Server...
+[2026-05-05 19:59:18.270] UDP Ticker Server started on port 8001.
+[2026-05-05 19:59:18.326] HTTP Protocol Server started. Listening on http://localhost:8080/
+[2026-05-05 19:59:18.327] TCP Server started. Listening on port 8000...
+[2026-05-05 19:59:40.228] New TCP connection accepted.
+[2026-05-05 19:59:40.238] [TCP] Client connected: 127.0.0.1:59002 assigned to user#1
+[2026-05-05 19:59:59.090] New TCP connection accepted.
+[2026-05-05 19:59:59.091] [TCP] Client connected: 127.0.0.1:58917 assigned to user#2
+[2026-05-05 20:00:39.056] [HTTP] Received request for: /user
+[2026-05-05 20:00:39.060] [HTTP] Responded with status 404
+[2026-05-05 20:00:39.197] [HTTP] Received request for: /favicon.ico
+[2026-05-05 20:00:39.199] [HTTP] Responded with status 404
+[2026-05-05 20:01:32.559] [TCP] Received from user#1: loan
+[2026-05-05 20:01:32.570] [TCP] Sent to user#1: CHATBOT: We offer personal and business loans. Please visit our website to apply.
+[2026-05-05 20:01:37.349] [TCP] Received from user#2: loan
+[2026-05-05 20:01:37.349] [TCP] Sent to user#2: CHATBOT: We offer personal and business loans. Please visit our website to apply.
+[2026-05-05 20:01:58.020] [TCP] Received from user#1: DEPOSIT:100
+[2026-05-05 20:01:58.024] [TCP] Sent to user#1: SUCCESS: Deposited $100. New Balance: $1100.00
+[2026-05-05 20:02:02.508] [HTTP] Received request for: /user
+[2026-05-05 20:02:02.509] [HTTP] Responded with status 404
+[2026-05-05 20:02:03.046] [HTTP] Received request for: /user
+[2026-05-05 20:02:03.046] [HTTP] Responded with status 404
+[2026-05-05 20:02:08.272] [TCP] Received from user#2: DEPOSIT:100
+[2026-05-05 20:02:08.272] [TCP] Sent to user#2: SUCCESS: Deposited $100. New Balance: $1100.00
+[2026-05-05 20:02:12.023] [TCP] Received from user#2: balance
+[2026-05-05 20:02:12.024] [TCP] Sent to user#2: Current Balance: $1100.00
+[2026-05-05 20:02:18.419] [TCP] Received from user#1: balance
+[2026-05-05 20:02:18.420] [TCP] Sent to user#1: Current Balance: $1100.00
+[2026-05-05 20:02:24.877] Received UDP GET_RATES from 127.0.0.1:52191
+[2026-05-05 20:02:24.878] Sent UDP exchange rates to 127.0.0.1:52191
+[2026-05-05 20:02:29.369] Received UDP GET_RATES from 127.0.0.1:52192
+[2026-05-05 20:02:29.370] Sent UDP exchange rates to 127.0.0.1:52192
+[2026-05-05 20:02:36.478] [HTTP] Received request for: /user
+[2026-05-05 20:02:36.478] [HTTP] Responded with status 404
+[2026-05-05 20:02:38.071] [TCP] Received from user#1: exit
+[2026-05-05 20:02:38.072] [TCP] Sent to user#1: CHATBOT: Goodbye!
+[2026-05-05 20:02:38.074] [TCP] Error with user#1: Unable to read data from the transport connection: An established connection was aborted by the software in your host machine..
+[2026-05-05 20:02:38.074] [TCP] user#1 disconnected.
+[2026-05-05 20:02:39.437] [TCP] Received from user#2: exit
+[2026-05-05 20:02:39.438] [TCP] Sent to user#2: CHATBOT: Goodbye!
+[2026-05-05 20:02:39.438] [TCP] Error with user#2: Unable to read data from the transport connection: An established connection was aborted by the software in your host machine..
+[2026-05-05 20:02:39.439] [TCP] user#2 disconnected.
+[2026-05-05 20:03:02.623] Initializing SecureBank Server...
+[2026-05-05 20:03:02.649] UDP Ticker Server started on port 8001.
+[2026-05-05 20:03:02.671] HTTP Protocol Server started. Listening on http://localhost:8080/
+[2026-05-05 20:03:02.671] TCP Server started. Listening on port 8000...
+[2026-05-05 20:03:17.961] New TCP connection accepted.
+[2026-05-05 20:03:17.966] [TCP] Client connected: 127.0.0.1:50218 assigned to user#1
+[2026-05-05 20:03:25.349] [HTTP] Received request for: /user
+[2026-05-05 20:03:25.352] [HTTP] Responded with status 404
+[2026-05-05 20:05:14.880] [TCP] Received from user#1: exit
+[2026-05-05 20:05:14.891] [TCP] Sent to user#1: CHATBOT: Goodbye!
+[2026-05-05 20:05:14.895] [TCP] Error with user#1: Unable to read data from the transport connection: An established connection was aborted by the software in your host machine..
+[2026-05-05 20:05:14.895] [TCP] user#1 disconnected.
+[2026-05-05 20:08:38.974] Initializing SecureBank Server...
+[2026-05-05 20:08:39.001] UDP Ticker Server started on port 8001.
+[2026-05-05 20:08:39.025] HTTP Protocol Server started. Listening on http://localhost:8080/
+[2026-05-05 20:08:39.026] TCP Server started. Listening on port 8000...
+[2026-05-05 20:09:01.797] New TCP connection accepted.
+[2026-05-05 20:09:01.803] [TCP] Client connected: 127.0.0.1:53049 assigned to user1
+[2026-05-05 20:09:15.469] New TCP connection accepted.
+[2026-05-05 20:09:15.470] [TCP] Client connected: 127.0.0.1:53054 assigned to user2
+[2026-05-05 20:09:33.742] [TCP] Received from user1: DEPOSIT:100
+[2026-05-05 20:09:33.755] [TCP] Sent to user1: SUCCESS: Deposited $100. New Balance: $1100.00
+[2026-05-05 20:09:36.157] [TCP] Received from user2: DEPOSIT:100
+[2026-05-05 20:09:36.158] [TCP] Sent to user2: SUCCESS: Deposited $100. New Balance: $1100.00
+[2026-05-05 20:09:42.533] [HTTP] Received request for: /user1
+[2026-05-05 20:09:42.537] [HTTP] Responded with status 200
+[2026-05-05 20:10:34.279] Initializing SecureBank Server...
+[2026-05-05 20:10:34.304] UDP Ticker Server started on port 8001.
+[2026-05-05 20:10:34.328] HTTP Protocol Server started. Listening on http://localhost:8080/
+[2026-05-05 20:10:34.329] TCP Server started. Listening on port 8000...
+[2026-05-05 20:10:55.730] New TCP connection accepted.
+[2026-05-05 20:10:55.736] [TCP] Client connected: 127.0.0.1:51604 assigned to user1
+[2026-05-05 20:11:13.008] New TCP connection accepted.
+[2026-05-05 20:11:13.009] [TCP] Client connected: 127.0.0.1:55272 assigned to user2
+[2026-05-05 20:11:40.102] [TCP] Received from user1: DEPOSIT:100
+[2026-05-05 20:11:40.115] [TCP] Sent to user1: SUCCESS: Deposited $100. New Balance: $1100.00
+[2026-05-05 20:11:42.399] [TCP] Received from user2: DEPOSIT:100
+[2026-05-05 20:11:42.399] [TCP] Sent to user2: SUCCESS: Deposited $100. New Balance: $1100.00
+[2026-05-05 20:12:10.460] Received UDP GET_RATES from 127.0.0.1:56887
+[2026-05-05 20:12:10.461] Sent UDP exchange rates to 127.0.0.1:56887
+[2026-05-05 20:12:15.330] Received UDP GET_RATES from 127.0.0.1:56888
+[2026-05-05 20:12:15.331] Sent UDP exchange rates to 127.0.0.1:56888
+[2026-05-05 20:12:31.734] [HTTP] Received request for: /user1
+[2026-05-05 20:12:31.740] [HTTP] Responded with status 200
+[2026-05-05 20:12:43.598] [TCP] Received from user1: exit
+[2026-05-05 20:12:43.599] [TCP] Sent to user1: CHATBOT: Goodbye!
+[2026-05-05 20:12:43.602] [TCP] Error with user1: Unable to read data from the transport connection: An established connection was aborted by the software in your host machine..
+[2026-05-05 20:12:43.602] [TCP] user1 disconnected.
+[2026-05-12 23:26:38.370] Initializing SecureBank Server...
+[2026-05-12 23:26:38.406] UDP Ticker Server started on port 8001.
+[2026-05-12 23:26:38.437] HTTP Protocol Server started. Listening on http://localhost:8080/
+[2026-05-12 23:26:38.438] TCP Server started. Listening on port 8000...
+[2026-05-12 23:26:49.752] New TCP connection accepted.
+[2026-05-12 23:26:49.758] [TCP] Client connected: 127.0.0.1:57532 assigned to user1
+[2026-05-12 23:27:19.564] New TCP connection accepted.
+[2026-05-12 23:27:19.565] [TCP] Client connected: 127.0.0.1:56243 assigned to user2
+[2026-05-12 23:27:25.095] [TCP] Received from user2: hi
+[2026-05-12 23:27:25.105] [TCP] Sent to user2: CHATBOT: I didn't quite understand that. Please ask about 'help', 'hours', or 'loan'.
+[2026-05-12 23:27:32.561] [TCP] Received from user1: hi
+[2026-05-12 23:27:32.562] [TCP] Sent to user1: CHATBOT: I didn't quite understand that. Please ask about 'help', 'hours', or 'loan'.
+[2026-05-12 23:27:34.535] Received UDP GET_RATES from 127.0.0.1:60670
+[2026-05-12 23:27:34.536] Sent UDP exchange rates to 127.0.0.1:60670
+[2026-05-12 23:27:50.318] [HTTP] Received request for: /
+[2026-05-12 23:27:50.322] [HTTP] Responded with status 200
+[2026-05-12 23:27:50.504] [HTTP] Received request for: /favicon.ico
+[2026-05-12 23:27:50.505] [HTTP] Responded with status 404
+[2026-05-12 23:27:53.465] [HTTP] Received request for: /user1
+[2026-05-12 23:27:53.467] [HTTP] Responded with status 200
+[2026-05-12 23:28:10.335] [TCP] Received from user2: deposit 100
+[2026-05-12 23:28:10.336] [TCP] Sent to user2: CHATBOT: I didn't quite understand that. Please ask about 'help', 'hours', or 'loan'.
+[2026-05-12 23:28:17.407] [TCP] Received from user2: DEPOSIT:1000
+[2026-05-12 23:28:17.410] [TCP] Sent to user2: SUCCESS: Deposited $1000. New Balance: $2000.00
+[2026-05-12 23:28:26.529] [TCP] Received from user1: DEPOSIT:1000
+[2026-05-12 23:28:26.530] [TCP] Sent to user1: SUCCESS: Deposited $1000. New Balance: $2000.00
+[2026-05-12 23:28:29.533] [HTTP] Received request for: /user1
+[2026-05-12 23:28:29.534] [HTTP] Responded with status 200
+[2026-05-12 23:28:32.387] [HTTP] Received request for: /
+[2026-05-12 23:28:32.388] [HTTP] Responded with status 200
+[2026-05-12 23:28:33.413] [HTTP] Received request for: /
+[2026-05-12 23:28:33.425] [HTTP] Responded with status 200
+[2026-05-12 23:28:35.115] [HTTP] Received request for: /user1
+[2026-05-12 23:28:35.116] [HTTP] Responded with status 200
+[2026-05-12 23:28:37.723] [HTTP] Received request for: /user2
+[2026-05-12 23:28:37.724] [HTTP] Responded with status 200
+[2026-05-12 23:28:44.906] [TCP] Received from user1: exit
+[2026-05-12 23:28:44.907] [TCP] Sent to user1: CHATBOT: Goodbye!
+[2026-05-12 23:28:44.909] [TCP] Error with user1: Unable to read data from the transport connection: An established connection was aborted by the software in your host machine..
+[2026-05-12 23:28:44.910] [TCP] user1 disconnected.
+[2026-05-12 23:28:46.731] [TCP] Received from user2: exit
+[2026-05-12 23:28:46.731] [TCP] Sent to user2: CHATBOT: Goodbye!
+[2026-05-12 23:28:46.732] [TCP] Error with user2: Unable to read data from the transport connection: An established connection was aborted by the software in your host machine..
+[2026-05-12 23:28:46.732] [TCP] user2 disconnected.

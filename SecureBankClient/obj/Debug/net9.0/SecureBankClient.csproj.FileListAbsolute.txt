@@ -1,0 +1,14 @@
+D:\امسح\data communication\SecureBankClient\bin\Debug\net9.0\SecureBankClient.exe
+D:\امسح\data communication\SecureBankClient\bin\Debug\net9.0\SecureBankClient.deps.json
+D:\امسح\data communication\SecureBankClient\bin\Debug\net9.0\SecureBankClient.runtimeconfig.json
+D:\امسح\data communication\SecureBankClient\bin\Debug\net9.0\SecureBankClient.dll
+D:\امسح\data communication\SecureBankClient\bin\Debug\net9.0\SecureBankClient.pdb
+D:\امسح\data communication\SecureBankClient\obj\Debug\net9.0\SecureBankClient.GeneratedMSBuildEditorConfig.editorconfig
+D:\امسح\data communication\SecureBankClient\obj\Debug\net9.0\SecureBankClient.AssemblyInfoInputs.cache
+D:\امسح\data communication\SecureBankClient\obj\Debug\net9.0\SecureBankClient.AssemblyInfo.cs
+D:\امسح\data communication\SecureBankClient\obj\Debug\net9.0\SecureBankClient.csproj.CoreCompileInputs.cache
+D:\امسح\data communication\SecureBankClient\obj\Debug\net9.0\SecureBankClient.dll
+D:\امسح\data communication\SecureBankClient\obj\Debug\net9.0\refint\SecureBankClient.dll
+D:\امسح\data communication\SecureBankClient\obj\Debug\net9.0\SecureBankClient.pdb
+D:\امسح\data communication\SecureBankClient\obj\Debug\net9.0\SecureBankClient.genruntimeconfig.cache
+D:\امسح\data communication\SecureBankClient\obj\Debug\net9.0\ref\SecureBankClient.dll

@@ -1,0 +1,13 @@
+.vs/
+bin/
+obj/
+Debug/
+Release/
+*.exe
+*.pdb
+*.user
+*.suo
+*.log
+*.ipch
+*.dbmdl
+*.tmp

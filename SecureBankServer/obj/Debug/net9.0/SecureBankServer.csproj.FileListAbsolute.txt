@@ -1,0 +1,14 @@
+D:\امسح\data communication\SecureBankServer\bin\Debug\net9.0\SecureBankServer.exe
+D:\امسح\data communication\SecureBankServer\bin\Debug\net9.0\SecureBankServer.deps.json
+D:\امسح\data communication\SecureBankServer\bin\Debug\net9.0\SecureBankServer.runtimeconfig.json
+D:\امسح\data communication\SecureBankServer\bin\Debug\net9.0\SecureBankServer.dll
+D:\امسح\data communication\SecureBankServer\bin\Debug\net9.0\SecureBankServer.pdb
+D:\امسح\data communication\SecureBankServer\obj\Debug\net9.0\SecureBankServer.GeneratedMSBuildEditorConfig.editorconfig
+D:\امسح\data communication\SecureBankServer\obj\Debug\net9.0\SecureBankServer.AssemblyInfoInputs.cache
+D:\امسح\data communication\SecureBankServer\obj\Debug\net9.0\SecureBankServer.AssemblyInfo.cs
+D:\امسح\data communication\SecureBankServer\obj\Debug\net9.0\SecureBankServer.csproj.CoreCompileInputs.cache
+D:\امسح\data communication\SecureBankServer\obj\Debug\net9.0\SecureBankServer.dll
+D:\امسح\data communication\SecureBankServer\obj\Debug\net9.0\refint\SecureBankServer.dll
+D:\امسح\data communication\SecureBankServer\obj\Debug\net9.0\SecureBankServer.pdb
+D:\امسح\data communication\SecureBankServer\obj\Debug\net9.0\SecureBankServer.genruntimeconfig.cache
+D:\امسح\data communication\SecureBankServer\obj\Debug\net9.0\ref\SecureBankServer.dll
