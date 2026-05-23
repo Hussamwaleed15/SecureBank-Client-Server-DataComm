@@ -71,7 +71,7 @@ This system requires both the Server and the Client to be running simultaneously
 ### 1. Start the Server
 Open a terminal (Command Prompt or PowerShell) and run the following commands:
 ```powershell
-cd "d:\امسح\data communication\SecureBankServer"
+cd "d:\\data communication\SecureBankServer"
 dotnet run
 ```
 *Wait until you see the messages indicating the TCP, UDP, and HTTP servers are listening.*
@@ -79,7 +79,7 @@ dotnet run
 ### 2. Start the GUI Client
 Open a **second, separate terminal** and run the following commands:
 ```powershell
-cd "d:\امسح\data communication\SecureBankClientGUI"
+cd "d:\\data communication\SecureBankClientGUI"
 dotnet run
 ```
 *The modern WPF application window will appear.*
